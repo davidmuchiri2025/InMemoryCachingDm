@@ -1,0 +1,4 @@
+﻿namespace InMemoryCachingDm.DTOs
+{
+    public record ProductCreationDto(string Name, string Description, decimal Price);
+}

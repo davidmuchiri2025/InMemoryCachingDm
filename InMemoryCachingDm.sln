@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InMemoryCachingDm", "InMemoryCachingDm\InMemoryCachingDm.csproj", "{7536FD47-C25A-4FE7-AE02-98713790551E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7536FD47-C25A-4FE7-AE02-98713790551E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7536FD47-C25A-4FE7-AE02-98713790551E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7536FD47-C25A-4FE7-AE02-98713790551E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7536FD47-C25A-4FE7-AE02-98713790551E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F9B8181-2475-465B-959E-2026C10CEFB9}
+	EndGlobalSection
+EndGlobal
