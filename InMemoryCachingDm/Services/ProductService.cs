@@ -21,16 +21,21 @@ namespace InMemoryCachingDm.Services
             this.logger = logger;
         }
 
-        public async Task Add(ProductCreationDto request)
+        public async Task<Product> Add(ProductCreationDto request)
         {
             var product = new Product(request.Name, request.Description, request.Price);
+
             await context.Products.AddAsync(product);
             await context.SaveChangesAsync();
-            // invalidate cache for products, as new product is added
+
+            // invalidate cache
             var cacheKey = "products";
             logger.LogInformation("invalidating cache for key: {CacheKey} from cache.", cacheKey);
             cache.Remove(cacheKey);
+
+            return product; // return the created product
         }
+
 
         public async Task<Product> Get(Guid id)
         {

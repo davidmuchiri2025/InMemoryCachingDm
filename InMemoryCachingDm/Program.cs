@@ -35,9 +35,10 @@ app.MapGet("/products/{id:guid}", async (Guid id, IProductService service) =>
 
 app.MapPost("/products", async (ProductCreationDto product, IProductService service) =>
 {
-    await service.Add(product);
-    return Results.CreatedAtRoute();
+    var createdProduct = await service.Add(product);
+    return Results.Created($"/products/{createdProduct.Id}", createdProduct);
 });
+
 
 app.UseHttpsRedirection();
 app.Run();

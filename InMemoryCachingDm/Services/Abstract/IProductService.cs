@@ -7,6 +7,6 @@ namespace InMemoryCachingDm.Services.Abstract
     {
         Task<Product> Get(Guid id);
         Task<List<Product>> GetAll();
-        Task Add(ProductCreationDto product);
+        Task<Product> Add(ProductCreationDto product);
         }
     }
